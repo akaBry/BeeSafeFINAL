@@ -1,0 +1,9 @@
+# BeeSafe has no Python runtime dependencies.
+# This project uses Node.js for both frontend and backend.
+#
+# Quick setup:
+#   cd backend && npm install
+#   cd ../frontend && npm install
+#
+# This file is intentionally comment-only so the command below succeeds:
+#   pip install -r requirements.txt
